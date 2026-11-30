@@ -2,10 +2,10 @@
 
 Checked every 5 minutes from GitHub Actions. GitHub can leave gaps between runs.
 
-- Checks: 3132
-- Both endpoints returned 200: 3132
+- Checks: 3133
+- Both endpoints returned 200: 3133
 - Uptime: 100.00%
 - First check: 2026-11-01T05:08:14Z
-- Last check: 2026-11-30T09:18:05Z
+- Last check: 2026-11-30T09:23:07Z
 
 Raw data: [history.csv](history.csv)
